@@ -2,6 +2,13 @@
 ## 程序简介
 心理测评、缓解压力的微信小程序
 ## 程序页面
+* 页面导图
+
+![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-mindmap.png?raw=true)
+
+* 各分页图
+
+![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-index.png?raw=true)
 ## 程序逻辑
 ## 版本控制
 使用Github进行版本同步, 可以实现多人合作开发，大大得压缩了开发时间。这里有一篇关于微信自带的版本控制的[教程](https://static.oschina.net/news/99140/mini-program-gitee)。
