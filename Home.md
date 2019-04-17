@@ -1,4 +1,4 @@
-# The mini-program wiki
+# # The mini-program wiki
 ## 程序简介
 ？？？？？？？？
 ## 程序页面
@@ -21,4 +21,4 @@ git push origin master
 #当你想拉取项目时
 git pull
 ```
-你只需要在微信小程序开发软件中，选择导入项目，找到刚刚clone的地址，选择即可。
+你只需要在微信小程序开发软件中，选择导入项目，找到刚刚clone的地址，选择即可。## ### 
