@@ -11,16 +11,24 @@
 * **各分页图**
    * **首页**
 
-  ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-index.png?raw=true)
+   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-index.png?raw=true)
    
    1. 顶部是轮播图，可以适当放置广告，提示测评入口，以及推荐一些会员和付费内容。
    2. 推荐歌单和推荐电影，卡片式设计，各每排三个，共两排。以图片为背景，名称放置在底部。提供各种缓解情绪的歌单和电影。
    3. 轻小说或鸡汤文，长度适中，能快速阅读的文章。
-  * **夸夸圈**
+   * **夸夸圈**
    
   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-kuakuaquan.png?raw=true)
 
   每个人都可以发夸夸圈，点赞，评论。当然我们也会过滤掉一些负面消极的评论。
+
+  * **测评**
+
+  ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-test-main.png?raw=true)
+
+  直接进行测评。
+
+
   * **我**
  
   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-user.png?raw=true)
@@ -29,33 +37,33 @@
       
      1. **我的会员**
 
-   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-uservip.png?raw=true)
+     ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-uservip.png?raw=true)
 
-   成为会员，我们提供一些特定的服务，能够准确地为用户解决问题。
+     成为会员，我们提供一些特定的服务，能够准确地为用户解决问题。
 
      2. **我的测评**
 
-   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-test.png?raw=true)
+     ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-test.png?raw=true)
 
-   拥有大量题库，精确地评估，专业的分析。
+     拥有大量题库，精确地评估，专业的分析。
 
      3. **我的收藏**
    
-   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-collections.png?raw=true)
+     ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-collections.png?raw=true)
 
-   收藏你感兴趣的资源，随时可以翻看。
+     收藏你感兴趣的资源，随时可以翻看。
 
      4. **我的消息**
    
-   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-messages.png?raw=true)
+     ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-messages.png?raw=true)
 
-   夸夸圈消息评论随时提醒，更有小秘书每日推送哟。
+     夸夸圈消息评论随时提醒，更有小秘书每日推送哟。
 
-    5. **我的购买**
+     5. **我的购买**
    
-   ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-purchase.png?raw=true)
+     ![](https://github.com/2019internetplus/mini-program-res/blob/master/mini-program-ui-purchase.png?raw=true)
 
-   付费的优质内容罗列其中。
+     付费的优质内容罗列其中。
 
 ## 程序逻辑
 
