@@ -67,7 +67,7 @@
 * **u_id** 用户id
 * **max_value** 情绪最大值
 * **min_value** 情绪最小值
-* **avearage_value** 情绪平均值
+* **average_value** 情绪平均值
 * **variance** 情绪方差值
 * **from_date** 开始时间
 * **to_date** 结束时间
